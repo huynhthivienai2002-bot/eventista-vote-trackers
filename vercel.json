@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/votes",
+      "destination": "/api/votes.js"
+    }
+  ]
+}
